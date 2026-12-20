@@ -1,0 +1,24 @@
+# Release binaries belong on GitHub Releases, not in git history.
+*.apk
+*.apks
+*.aab
+*.zip
+
+# Signing material and local secrets
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+local.properties
+secrets/
+.env
+.env.*
+# Android / IDE / build outputs
+.gradle/
+build/
+.cxx/
+captures/
+.idea/
+*.iml
+.DS_Store

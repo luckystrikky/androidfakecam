@@ -1,0 +1,28 @@
+AndroidVirtualCam
+Copyright (C) 2026 Lukester Vods
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+AndroidVirtualCam builds on earlier virtual-camera and root-free
+Xposed work. Credit belongs to those projects and their authors:
+
+- Cross2pro/android_VCAM-Revise
+  https://github.com/Cross2pro/android_VCAM-Revise
+  Revised Xposed virtual camera, forked from w2016561536/android_virtual_cam
+  https://github.com/w2016561536/android_virtual_cam
+
+- JingMatrix/LSPatch
+  https://github.com/JingMatrix/LSPatch
+  Root-free LSPatch runtime used to load the camera module into a target app.
+  Upstream: LSPosed/LSPatch
+  https://github.com/LSPosed/LSPatch
+
+- RikkaApps/Shizuku
+  https://github.com/RikkaApps/Shizuku
+  Used at setup time so the patched app can be installed without root.
+  Shizuku is a separate app; install it from the official Shizuku downloads.
+
+The v1.0.0 APK is published on this repository's GitHub Releases page.
