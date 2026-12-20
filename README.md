@@ -135,17 +135,6 @@ Open the System station and send a report from there. Include the device name, A
 **How do I check the download?**  
 Compare the APK SHA-256 with `efa793bc813b3c78810bf27c120bc5a8dcd048f0a3ae6d332d599a90fdfd23de`.
 
-## Limitations
-
-- Compatibility depends on the camera app. Some apps refuse a re-signed APK, use a camera path the module does not cover, or crash after patching. Use the Free test on one app before you buy Pro.
-- Patching replaces the original app. App data for that package is removed when you uninstall it.
-- Play Store updates overwrite the patch.
-- Free is a compatibility test: one app, still photos, a corner watermark, and a 5-minute session.
-- Live streams, Full HD video, dual camera feeds, the floating deck, Quick Settings tile, transform controls, and synced audio are Pro features.
-- AndroidVirtualCam does not ship camera presets or beauty filters.
-- Shizuku must be running while you patch and install. After a reboot, start Shizuku again.
-- Split or otherwise unusual app packages can fail to patch. The Targets station reports the install result.
-
 ## License and credits
 
 AndroidVirtualCam is released under the [GNU General Public License v3.0](LICENSE).
