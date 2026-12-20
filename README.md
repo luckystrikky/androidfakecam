@@ -152,7 +152,6 @@ AndroidVirtualCam is released under the [GNU General Public License v3.0](LICENS
 
 This project builds on:
 
-- [Cross2pro/android_VCAM-Revise](https://github.com/Cross2pro/android_VCAM-Revise), the revised Xposed virtual camera forked from [w2016561536/android_virtual_cam](https://github.com/w2016561536/android_virtual_cam)
 - [JingMatrix/LSPatch](https://github.com/JingMatrix/LSPatch), the root-free patcher runtime bundled with the app (upstream [LSPosed/LSPatch](https://github.com/LSPosed/LSPatch))
 - [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku), installed separately for the root-free install path
 
