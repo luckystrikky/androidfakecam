@@ -106,7 +106,7 @@ If Shizuku can install packages, AndroidVirtualCam uses that path. Otherwise And
 ## FAQ
 
 **Does this need root?**  
-The v1 setup uses Shizuku and wireless debugging.
+No. AndroidVirtualCam does not need root. Setup uses Shizuku and wireless debugging instead.
 
 **Should I buy Pro before trying the app?**  
 Start with Free. It is a watermarked test: 1 test app, still photo only, a subtle corner watermark, and a 5-minute active session cap. If that camera app works, upgrade to Pro.
